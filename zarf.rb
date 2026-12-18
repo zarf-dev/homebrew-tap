@@ -5,40 +5,40 @@
 class Zarf < Formula
   desc "Airgap Native Package Manager for Kubernetes"
   homepage "https://zarf.dev/"
-  version "1.1.1"
+  version "1.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/zarf-dev/zarf/releases/download/v1.1.1/zarf_v1.1.1_Darwin_amd64"
-      sha256 "9aefe13057c47749e1c66e131c2b3b538ee2903cff2afda4079b3487a26dbf58"
+      url "https://github.com/zarf-dev/zarf/releases/download/v1.2.0/zarf_v1.2.0_Darwin_amd64"
+      sha256 "686c32d13cb0004cd18601043ba93f3c82a62176b6fb4042a0d1793dfcdab80f"
 
       define_method(:install) do
-        bin.install "zarf_v1.1.1_Darwin_amd64" => "zarf"
+        bin.install "zarf_v1.2.0_Darwin_amd64" => "zarf"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/zarf-dev/zarf/releases/download/v1.1.1/zarf_v1.1.1_Darwin_arm64"
-      sha256 "27682965fa6d2bb360a201dbbfff7e54200fcbfa731e9ac59058ca2c2c6aa769"
+      url "https://github.com/zarf-dev/zarf/releases/download/v1.2.0/zarf_v1.2.0_Darwin_arm64"
+      sha256 "4e963ec163842da829d3e5e833e8d894f5885b8810639ebd02ddd2312eb404aa"
 
       define_method(:install) do
-        bin.install "zarf_v1.1.1_Darwin_arm64" => "zarf"
+        bin.install "zarf_v1.2.0_Darwin_arm64" => "zarf"
       end
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/zarf-dev/zarf/releases/download/v1.1.1/zarf_v1.1.1_Linux_amd64"
-      sha256 "a892491b444a38c061b62c87e123da070405e3431fcd1e9adf597129c9aca59f"
+      url "https://github.com/zarf-dev/zarf/releases/download/v1.2.0/zarf_v1.2.0_Linux_amd64"
+      sha256 "e1b446ab0c863b85a87e1063b47f841885fc6e42cb377cd5cc7ce8fe6e6e23bf"
       define_method(:install) do
-        bin.install "zarf_v1.1.1_Linux_amd64" => "zarf"
+        bin.install "zarf_v1.2.0_Linux_amd64" => "zarf"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/zarf-dev/zarf/releases/download/v1.1.1/zarf_v1.1.1_Linux_arm64"
-      sha256 "7ae3e200c4abf92ffce5f586485eaeead53418ba69186bcabd7cc11781772cf4"
+      url "https://github.com/zarf-dev/zarf/releases/download/v1.2.0/zarf_v1.2.0_Linux_arm64"
+      sha256 "e7458081da05954a3c6fda7437c84515a002e02cc71bff73675bf27b616c20c3"
       define_method(:install) do
-        bin.install "zarf_v1.1.1_Linux_arm64" => "zarf"
+        bin.install "zarf_v1.2.0_Linux_arm64" => "zarf"
       end
     end
   end
